@@ -347,6 +347,29 @@ grids:
       theta_b: 2.0
       hc: 250.0
 
+  # --- New Zealand ---
+
+  new_zealand:
+    state: null
+    # Both main islands plus the Tasman Front / East Auckland Current to the
+    # north, the Campbell Plateau and Subtropical Front to the south, and the
+    # western Challenger Plateau. eta tilts slightly NNE along the island arc.
+    # The east edge is held just west of the dateline (max lon ~179.9E, ~100 km
+    # off East Cape) because the plotting code assumes domains don't cross 180;
+    # the Chatham Islands (176.5W) are therefore outside.
+    grid_kwargs:
+      nx: 260
+      ny: 480
+      size_x: 1300
+      size_y: 2400
+      center_lon: 171.9
+      center_lat: -41.0
+      rot: -5    # NZ arc bears ~NNE overall; larger tilts push the NE corner past 180
+      N: 3
+      theta_s: 5.0
+      theta_b: 2.0
+      hc: 250.0
+
   # --- Basin-scale grids (100 km resolution) ---
 
   pacific-100km:
