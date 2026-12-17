@@ -1,0 +1,6 @@
+
+# movies/animations: too large for GitHub (keep locally or share via release/Drive)
+*.mp4
+*.gif
+*.mov
+*.webm
